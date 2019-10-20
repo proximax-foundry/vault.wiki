@@ -1,4 +1,4 @@
-# Setup Without Private Key
+## Setup Without Private Key
 <p align="justify">
 Once the app is installed, you will need to setup your Master Password first. To do so, just launch the app and provide your "Master Password" and confirm it on "Confirm Password". 
 
@@ -14,7 +14,7 @@ You may opt to click the <img src="https://user-images.githubusercontent.com/560
 If successful, you will be redirected immediately to the main application.
 </p>
 
-# Setup With Private Key
+## Setup With Private Key
 <p align="justify">
 If you have used the application previously, then that means you already have an assigned Private Key. Private Key is a security feature of the application that holds the info of your account. It is advisable that you always keep your Private Key in somewhere safe and never share it with anybody. 
 
