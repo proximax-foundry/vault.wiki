@@ -1,3 +1,5 @@
+## Add Entry Pop-up
+
 To add an entry, simply right click on the table then click "Add Entry" action.
 
 <p align="center">
@@ -9,7 +11,7 @@ On click will launch the "Add Entry" pop-up. From here, you can now start provid
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/56098414/67209045-39bd2d80-f449-11e9-8839-607dd0c9470d.png">
-<br><i>Add Entry action</i>
+<br><i>Add Entry pop-up</i>
 </p>
 
 <ol type="A">
@@ -27,3 +29,32 @@ On click will launch the "Add Entry" pop-up. From here, you can now start provid
 </ol>
 
 Once done providing all the details, just click the OK button to create the entry, otherwise click Cancel button to disregard. If you proceed with the creation, new entry will be displayed in the entry list.
+
+## Icon Setup
+
+To set a different icon for your entry, just click the button next to "Icon" label. This will launch the "Icon Setup" pop-up.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/56098414/67209371-d089ea00-f449-11e9-9072-85908502a849.png">
+<br><i>Icon Setup pop-up</i>
+</p>
+
+<ol type="A">
+  <li>To use a built-in icon, just select "Use standard icon" radio button then select any of the icons available under it.</li>
+  <li>To use a custom icon, just select the "Use custom icon" radio button. Click Add button to select a custom icon from your local machine and upload it in the application. Once uploaded, you can then use it as an icon of your entry. You can remove a custom icon by selecting it then click Remove button.</li>
+  <li><>Once you are done selecting an icon for your entry, click OK button to use it, otherwise click Cancel button to disregard it.</li>
+</ol>
+
+## Password Generator
+This is a feature of the application that allows you to create a strong password. To use, just click the button with Key icon aligned to Repeat field. Doing so will launch the "Password Generator" pop-up.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/56098414/67209735-81908480-f44a-11e9-90e2-279780b73637.png">
+<br><i>Icon Setup pop-up</i>
+</p>
+
+1. To start using, indicate first the combination of characters that you want for your password by clicking on the available checkboxes (Capital letters, Small letters, Numbers, and Symbols).
+2. Set the length of the password via "Length" textbox.
+3. Set the number of the password to be created via "Amount" textbox.
+4. Once setup is done, click "Generate" button to start generating the password/s.
+5. If you are not satisfied with the generated password/s, then click Clear button, otherwise click OK button to use it for your entry.
