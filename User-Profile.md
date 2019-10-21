@@ -2,7 +2,7 @@ To view your user profile, just click on the "User Profile" icon found in the up
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/56098414/67212327-cc140000-f44e-11e9-88f2-0fdf47e961ba.png">
-<br><i>Add Entry action</i>
+<br><i>User Profile icon</i>
 </p>
 
 <p align="justify">
@@ -11,7 +11,7 @@ User Profile pop-up displays all the information of your account such as the nam
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/56098414/67212502-109f9b80-f44f-11e9-9761-b11097bf8e5c.png">
-<br><i>Add Entry action</i>
+<br><i>User Profile pop-up</i>
 </p>
 
 <ul>
