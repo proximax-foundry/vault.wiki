@@ -2,5 +2,5 @@ You can easily use your credentials by right-clicking on an entry and use the co
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/56098414/67211343-2744f300-f44d-11e9-93fd-ef447d1492cb.png">
-<br><i>Add Entry action</i>
+<br><i>Copy functions</i>
 </p>
